@@ -2,9 +2,19 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace capaEntidad_1
+namespace capaEntidad
 {
-    internal class Venta
+    public class Venta
     {
+        public int IdVenta { get; set; }
+        public Usuario oUsuario { get; set; }
+        public string TipoDocumento { get; set; }
+        public string NumeroDocumento { get; set; }
+        public string NombreCliente { get; set; }
+        public decimal MontoPago { get; set; }
+        public decimal MontoCambio { get; set; }
+        public string FechaRegistro { get; set; }
+        public List<DetalleVenta> oDetalleVenta { get; set; }
+
     }
 }

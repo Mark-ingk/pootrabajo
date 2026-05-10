@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="capaDatos/capaDatos.csproj" />
+  <Project Path="capaEntidad/capaEntidad.csproj" />
+  <Project Path="capaNegocio/capaNegocio.csproj" />
   <Project Path="sistema de ventas/capaPresentacion.csproj" Id="4da08dd9-940b-4288-afb4-c888c088edd9" />
 </Solution>
